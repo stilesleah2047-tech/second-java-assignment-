@@ -1,4 +1,4 @@
-/*ASSIGNMENT 2.2
+/*ASSIGNMENT 2.1
 bronal ezekiel nyangweso
 Adm no:: S10-4554-2023
 */
@@ -21,3 +21,4 @@ public class VacationCost {
         System.out.println("Total Vacation Cost : $" + total);
     }
 }
+
